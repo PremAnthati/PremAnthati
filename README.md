@@ -1,72 +1,33 @@
-👋 Hi, I'm Premchand Anthati
+# Hi, I'm Premchand Anthati 👋
 
-🎓 3rd-year Engineering Student | 💻 Aspiring AI/ML Engineer | 🌐 Web Development Enthusiast
+**Computer Science undergraduate | AI/ML, NLP & MERN Stack Development**
 
-🚀 About Me
+B.Tech, RGUKT R.K Valley · CGPA: 8.8/10 · Open to software engineering and AI/ML internships.
 
-🔭 Currently working on machine learning & AI projects
+I build full-stack web applications and explore machine learning, retrieval-augmented generation (RAG), and semantic search.
 
-🌱 Exploring computer vision, recommendation systems, and frontend design
+## Featured projects
 
-🏆 Participated in multiple hackathons (e.g., AadhyaHackathon, healthcare projects)
+| Project | Highlights | Technologies |
+| --- | --- | --- |
+| [DeepGuard](https://github.com/PremAnthati/Depression_detection) | Research prototype for multilingual depression severity screening, explainability, and conversational support. Not a diagnostic tool. | Python, XLM-RoBERTa, Scikit-learn, SHAP, FastAPI, Streamlit, Gemini |
+| [Hybrid Query Expansion RAG](https://github.com/PremAnthati/Hybrid-Query-Expansion-RAG-with-SETR-Inspired-Set-Selection-for-Multi-Hop-QA) | Hybrid retrieval and SETR-inspired evidence selection for multi-hop QA. On 100 HotpotQA questions, the documented experiment reduced context from 10 to 2.6 chunks and increased set precision from 19% to 65.7%, with a recall trade-off from 95% to 80%. | Python, FAISS, BM25, BGE, RRF, RAG |
+| [University Management System](https://github.com/PremAnthati/University_Management_System) | MERN student portal with registration, JWT authentication, academic dashboard, attendance, results and fee management. | MongoDB, Express.js, React, Node.js, TypeScript |
+| [Breast Cancer Classification](https://github.com/PremAnthati/breast_cancer) | Machine learning classification project. | Python, Scikit-learn |
 
-🤝 Open to collaborating on open-source and real-world problem-solving projects
+## Technical skills
 
-🛠️ Tech Stack
+- **Languages:** Python, JavaScript, TypeScript (project experience), HTML, CSS
+- **Full stack:** MongoDB, Express.js, React, Node.js, FastAPI, REST APIs, JWT
+- **AI/ML:** Scikit-learn, Transformers, XLM-RoBERTa, SHAP, NLP, Gemini API
+- **Search & RAG:** FAISS, BM25, BGE embeddings, hybrid retrieval, reranking, query expansion
+- **Tools:** Git, GitHub, Docker, Streamlit, Render
 
-Languages: Python, C++, HTML, CSS, JavaScript
+## Interests
 
-ML/AI: Scikit-learn, TensorFlow, PyTorch (beginner)
+AI engineering, information retrieval, software engineering, full-stack development and open-source collaboration.
 
-Web Development: HTML, CSS, Bootstrap
+## Connect
 
-Tools: Git, GitHub, VS Code, Jupyter Notebook
-
-📌 Featured Projects
-🧠 Machine Learning
-
-image_classification
- → ML project for classifying images using Python
-
-breast_cancer
- → Hackathon project for healthcare data analysis and prediction
-
-🌐 Web Development
-
-login_page
- → A simple, responsive login page built with HTML & CSS
-
-project2
- → CSS-based frontend design experiments
-
-🤝 Open Source
-
-oppia
- → Forked contribution to the Oppia learning platform
-
-🎯 Hackathons
-
-AadhyaHackathon2.0
- → Hackathon problem statement implementation with team collaboration
-
-📫 Connect With Me
-
-💼 LinkedIn
- (add your profile link)
-
-📧 Email: your.email@example.com
-
-<!--
-**PremAnthati/PremAnthati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [LinkedIn](https://linkedin.com/in/prem-anthati-710191305)
+- [Email](mailto:premanthati50@gmail.com)
