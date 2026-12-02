@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title">
+<title id="title">Premchand Anthati — machine learning, NLP, and open source</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101027"/><stop offset="1" stop-color="#101f35"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#bba4ff"/><stop offset="1" stop-color="#64e8ce"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#bbc5ff" stroke-opacity=".1"/></pattern>
+  <clipPath id="frame"><rect x="1" y="1" width="958" height="338" rx="22"/></clipPath>
+</defs>
+<style>
+  text{font-family:ui-monospace,Consolas,monospace}
+  .pulse{animation:pulse 4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+  @media(prefers-reduced-motion:reduce){.pulse{animation:none}}
+</style>
+<g clip-path="url(#frame)">
+  <rect width="960" height="340" fill="url(#bg)"/>
+  <rect x="640" y="42" width="320" height="298" fill="url(#grid)"/>
+  <path d="M0 43H960" stroke="#343654"/>
+  <circle cx="27" cy="22" r="4" fill="#f89aa8"/><circle cx="43" cy="22" r="4" fill="#f4cb80"/><circle cx="59" cy="22" r="4" fill="#64e8ce"/>
+  <text x="82" y="27" fill="#acb5d3" font-size="14">~/premanthati</text>
+  <text x="50" y="111" fill="#64e8ce" font-size="18">$ whoami</text>
+  <text x="46" y="177" fill="#faf9ff" font-size="60" font-weight="700" letter-spacing="-3">Premchand Anthati</text>
+  <path d="M50 206H162" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <text x="50" y="244" fill="#c8c2f4" font-size="22">Machine learning · NLP · Open source</text>
+  <text x="50" y="290" fill="#b6c1d9" font-size="17">IIIT RGUKT RK Valley · CSE 2027</text>
+  <g transform="translate(790 185)" fill="none">
+    <circle r="104" stroke="#8272bd" stroke-opacity=".4"/>
+    <circle r="78" stroke="#ad93ff" stroke-opacity=".55" stroke-dasharray="3 7"/>
+    <path d="M-101 26L-51 -31L0 0L48 -42L100 22L43 66L0 0L-57 59L-101 26" stroke="url(#accent)" stroke-opacity=".75"/>
+    <g fill="#c3aeff"><circle cx="-51" cy="-31" r="5"/><circle cx="48" cy="-42" r="5"/><circle cx="-57" cy="59" r="5"/></g>
+    <g fill="#64e8ce"><circle cx="-101" cy="26" r="5"/><circle cx="100" cy="22" r="5"/><circle cx="43" cy="66" r="5"/><circle class="pulse" r="9"/></g>
+  </g>
+</g>
+<rect x="1" y="1" width="958" height="338" rx="22" fill="none" stroke="#514777" stroke-width="2"/>
+</svg>
