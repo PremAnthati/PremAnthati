@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Premchand Anthati · Python · ML · NLP" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:172554,48:6D28D9,100:0F766E&amp;height=160&amp;section=header&amp;text=Premchand%20Anthati&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Python%20%C2%B7%20Machine%20Learning%20%C2%B7%20NLP&amp;descAlignY=62" />
+<img width="100%" alt="Premchand Anthati · Python · ML · NLP" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:172554,48:6D28D9,100:0F766E&amp;height=160&amp;section=header&amp;animation=fadeIn&amp;text=Premchand%20Anthati&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Python%20%C2%B7%20Machine%20Learning%20%C2%B7%20NLP&amp;descAlignY=62" />
 
 # Premchand Anthati
 
@@ -41,13 +41,9 @@ Open-source documentation
 
 [Explore the experiment](https://github.com/PremAnthati/Hybrid-Query-Expansion-RAG-with-SETR-Inspired-Set-Selection-for-Multi-Hop-QA)
 
-```text
-Question + query expansion
-  → BM25 lexical search and FAISS dense search
-  → Reciprocal rank fusion
-  → Coverage-based passage selection
-  → Evidence for multi-hop question answering
-```
+<div align="center">
+  <img src="assets/retrieval-flow.svg" width="660" alt="Hybrid retrieval pipeline: query expansion, BM25 and FAISS retrieval, reciprocal rank fusion, coverage-based passage selection, and evidence for multi-hop QA" />
+</div>
 
 | HotpotQA benchmark · 100 questions | Baseline | With passage selection |
 | :--- | ---: | ---: |
@@ -111,5 +107,5 @@ Question + query expansion
 [View contribution history](https://github.com/PremAnthati#contribution-graph)
 
 <div align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:172554,48:6D28D9,100:0F766E&amp;height=90&amp;section=footer" />
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:172554,48:6D28D9,100:0F766E&amp;height=90&amp;section=footer&amp;animation=twinkling" />
 </div>
