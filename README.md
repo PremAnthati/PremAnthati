@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" alt="Premchand Anthati · Python · ML · NLP" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:071B2A,100:087F8C&amp;height=160&amp;section=header&amp;text=Premchand%20Anthati&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Python%20%C2%B7%20Machine%20Learning%20%C2%B7%20NLP&amp;descAlignY=62" />
+<img width="100%" alt="Premchand Anthati · Python · ML · NLP" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:172554,48:6D28D9,100:0F766E&amp;height=160&amp;section=header&amp;text=Premchand%20Anthati&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Python%20%C2%B7%20Machine%20Learning%20%C2%B7%20NLP&amp;descAlignY=62" />
 
 # Premchand Anthati
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=3100&amp;pause=1100&amp;color=18B7A1&amp;center=true&amp;vCenter=true&amp;width=670&amp;lines=%24%20python%20evaluate.py%20--task%20multilingual-nlp;%24%20python%20retrieve.py%20--method%20bm25%2Bfaiss;%24%20git%20log%20--oneline%20--%20open-source" alt="Multilingual NLP, hybrid retrieval, and open-source contributions" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=3100&amp;pause=1100&amp;color=A855F7&amp;center=true&amp;vCenter=true&amp;width=670&amp;lines=%24%20python%20evaluate.py%20--task%20multilingual-nlp;%24%20python%20retrieve.py%20--method%20bm25%2Bfaiss;%24%20git%20log%20--oneline%20--%20open-source" alt="Multilingual NLP, hybrid retrieval, and open-source contributions" />
 
 **Computer Science undergraduate at IIIT RGUKT RK Valley · Class of 2027**
 
@@ -16,6 +16,8 @@
 </div>
 
 ## `$ whoami`
+
+![Whoami](https://img.shields.io/badge/Whoami-7C3AED?style=flat-square)
 
 ```text
 prem@github:~$ whoami
@@ -34,6 +36,8 @@ Open-source documentation
 ---
 
 ## Featured project · Hybrid Retrieval for Multi-Hop QA
+
+![Featured experiment](https://img.shields.io/badge/Featured%20experiment-0284C7?style=flat-square)
 
 [Explore the experiment](https://github.com/PremAnthati/Hybrid-Query-Expansion-RAG-with-SETR-Inspired-Set-Selection-for-Multi-Hop-QA)
 
@@ -55,6 +59,8 @@ Question + query expansion
 
 ## More projects
 
+![More projects](https://img.shields.io/badge/More%20projects-0F766E?style=flat-square)
+
 | Project | What I built or evaluated |
 | :--- | :--- |
 | [DeepGuard](https://github.com/PremAnthati/Depression_detection) | Coordinated development and evaluation of an English–Hindi text classification research prototype. Combined XLM-RoBERTa embeddings and VADER sentiment features in a PyTorch classifier. |
@@ -64,6 +70,8 @@ Question + query expansion
 ---
 
 ## `$ ls tools/`
+
+![Tech stack](https://img.shields.io/badge/Tech%20stack-B45309?style=flat-square)
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,ts,react,nodejs,express,mongodb,docker,git&amp;perline=5" alt="Python, PyTorch, FastAPI, TypeScript, React, Node.js, Express, MongoDB, Docker, and Git" />
@@ -81,6 +89,8 @@ Question + query expansion
 
 ## `$ git log` · Open-source contributions
 
+![Open source](https://img.shields.io/badge/Open%20source-BE185D?style=flat-square)
+
 | Pull request | Contribution | Status |
 | :--- | :--- | :--- |
 | [Zulip #40859](https://github.com/zulip/zulip/pull/40859) | Updated Zulip’s API validation tutorial to use the current file-upload response field and show how to reproduce and interpret the OpenAPI schema validation error. | Open |
@@ -91,9 +101,15 @@ Question + query expansion
 
 ## GitHub activity
 
-[![GitHub followers](https://img.shields.io/github/followers/PremAnthati?style=for-the-badge&logo=github&color=087F8C)](https://github.com/PremAnthati?tab=followers)
-[![Public stars](https://img.shields.io/github/stars/PremAnthati?affiliations=OWNER&style=for-the-badge&logo=github&color=087F8C)](https://github.com/PremAnthati?tab=repositories)
+![GitHub activity](https://img.shields.io/badge/GitHub%20activity-4338CA?style=flat-square)
+
+[![GitHub followers](https://img.shields.io/github/followers/PremAnthati?style=for-the-badge&logo=github&color=7C3AED)](https://github.com/PremAnthati?tab=followers)
+[![Public stars](https://img.shields.io/github/stars/PremAnthati?affiliations=OWNER&style=for-the-badge&logo=github&color=7C3AED)](https://github.com/PremAnthati?tab=repositories)
 
 [Browse all repositories](https://github.com/PremAnthati?tab=repositories)
 
 [View contribution history](https://github.com/PremAnthati#contribution-graph)
+
+<div align="center">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:172554,48:6D28D9,100:0F766E&amp;height=90&amp;section=footer" />
+</div>
