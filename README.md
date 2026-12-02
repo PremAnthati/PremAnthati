@@ -39,6 +39,14 @@ I build and evaluate Python systems for multilingual text classification, search
 | Application development | FastAPI, Streamlit, TypeScript, React, Node.js, Express, MongoDB |
 | Developer tools | Git, GitHub, Docker |
 
+## Open-source contributions
+
+| Pull request | Contribution | Status |
+| :--- | :--- | :--- |
+| [Zulip #40859](https://github.com/zulip/zulip/pull/40859) | Updated Zulip’s API validation tutorial to use the current file-upload response field and show how to reproduce and interpret the OpenAPI schema validation error. | Open |
+
+[View public upstream pull requests](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3APremAnthati+-user%3APremAnthati)
+
 ## GitHub activity
 
 [![GitHub followers](https://img.shields.io/github/followers/PremAnthati?style=for-the-badge&logo=github&color=087F8C)](https://github.com/PremAnthati?tab=followers)
